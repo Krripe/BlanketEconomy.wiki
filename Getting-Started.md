@@ -13,27 +13,11 @@ To get started with **BlanketEconomy**, you need to install the mod and add it a
 **Gradle:**
 ```groovy
 repositories {
-   mavenCentral()
-   maven { url 'https://jitpack.io' }
+    mavenCentral()
+    maven("https://jitpack.io" )
 }
 
 dependencies {
-    implementation 'com.github.Krripe:BlanketEconomy:Tag'
+    implementation("com.github.Krripe:BlanketEconomy:Tag")
 }
-```
-
-**Maven:**
-```
-<repositories>
-    <repository>
-	<id>jitpack.io</id>
-	<url>https://jitpack.io</url>
-    </repository>
-</repositories>
-
-<dependency>
-    <groupId>com.github.Krripe</groupId>
-    <artifactId>BlanketEconomy</artifactId>
-    <version>Tag</version>
-</dependency>
 ```
