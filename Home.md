@@ -7,4 +7,4 @@ Welcome to the **BlanketEconomy** API documentation! This Wiki provides detailed
 - [API Overview](API-Overview)
 - [Function Documentation](Function-Documentation)
 
-For any questions or suggestions, please create an issue on the [GitHub repository](https://github.com/yourusername/BlanketEconomy/issues).
+For any questions or suggestions, please create an issue on the [GitHub repository](https://github.com/krripe/BlanketEconomy/issues).
