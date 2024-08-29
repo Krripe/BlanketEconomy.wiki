@@ -4,7 +4,7 @@ To get started with **BlanketEconomy**, you need to install the mod and add it a
 
 ## Installation
 
-1. Download the latest release from the [Releases](https://github.com/yourusername/BlanketEconomy/releases) page.
+1. Download the latest release from the [Releases](https://github.com/krripe/BlanketEconomy/releases) page.
 2. Place the `.jar` file in your Minecraft server's `mods` folder.
 3. Start your server to generate the configuration file (`config/blanketeconomy/config.json`).
 
@@ -18,5 +18,5 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.github.yourusername:BlanketEconomy:latest-release'
+    implementation 'com.github.krripe:BlanketEconomy:latest-release'
 }
