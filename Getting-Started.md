@@ -14,9 +14,10 @@ To use the API in your own project, add the following to your `build.gradle`:
 
 ```groovy
 repositories {
-    maven { url 'https://jitpack.io' }
+   mavenCentral()
+   maven { url 'https://jitpack.io' }
 }
 
 dependencies {
-    implementation 'com.github.krripe:BlanketEconomy:latest-release'
+    implementation 'com.github.Krripe:BlanketEconomy:Tag'
 }
