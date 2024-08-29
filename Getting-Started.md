@@ -10,8 +10,7 @@ To get started with **BlanketEconomy**, you need to install the mod and add it a
 
 ## Adding BlanketEconomy as a Dependency
 
-To use the API in your own project, add the following to your `build.gradle`:
-
+**Gradle:**
 ```groovy
 repositories {
    mavenCentral()
@@ -21,3 +20,20 @@ repositories {
 dependencies {
     implementation 'com.github.Krripe:BlanketEconomy:Tag'
 }
+```
+
+**Maven:**
+```
+<repositories>
+    <repository>
+	<id>jitpack.io</id>
+	<url>https://jitpack.io</url>
+    </repository>
+</repositories>
+
+<dependency>
+    <groupId>com.github.Krripe</groupId>
+    <artifactId>BlanketEconomy</artifactId>
+    <version>Tag</version>
+</dependency>
+```
