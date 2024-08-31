@@ -10,14 +10,22 @@ To get started with **BlanketEconomy**, you need to install the mod and add it a
 
 ## Adding BlanketEconomy as a Dependency
 
-**Gradle:**
-```groovy
-repositories {
-    mavenCentral()
-    maven("https://jitpack.io" )
-}
+* **How to add the jar to the project:**
+* download the latest version of the mod from [Modrinth](https://modrinth.com/mod/blanketeconomy)
+* then create a folder called "libs" in your project.
+* then add the file to the "libs" folder.
+* and then you can add dependencies and start your project.
 
+**Dependencies:**
+```groovy
 dependencies {
-    implementation("com.github.Krripe:BlanketEconomy:Tag")
+    ex:
+    modImplementation(files("libs/name jar file .jar"))
 }
+```
+
+**Imports**
+```
+import org.blanketeconomy.api.BlanketEconomyAPI
+import org.blanketeconomy.api.EconomyAPI
 ```
