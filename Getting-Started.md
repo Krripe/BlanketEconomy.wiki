@@ -28,4 +28,5 @@ dependencies {
 ```
 import org.blanketeconomy.api.BlanketEconomyAPI
 import org.blanketeconomy.api.EconomyAPI
+import org.blanketeconomy.utils.CustomColorParser
 ```
